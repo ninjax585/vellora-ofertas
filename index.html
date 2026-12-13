@@ -1,41 +1,171 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vellora Ofertas | As melhores ofertas</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#f7f7fa;color:#202033;font-family:Arial,sans-serif}
-header{background:#17152b;color:white;padding:25px 18px;text-align:center}
-.logo{font-size:29px;font-weight:bold;letter-spacing:1px}
-header p{color:#d2cdea;margin-bottom:0}
-main{max-width:1050px;margin:auto;padding:22px 16px}
-.hero{background:linear-gradient(120deg,#29234c,#7654a5);color:white;padding:35px 22px;border-radius:18px;margin-bottom:25px}
-.hero h1{font-size:27px;margin:0 0 10px}
-.hero p{line-height:1.5}
-input{width:100%;padding:15px;border:1px solid #ddd;border-radius:12px;font-size:16px;margin-bottom:25px}
-h2{font-size:21px}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
-.card{background:white;border-radius:15px;padding:15px;box-shadow:0 3px 15px #0000000c}
-.photo{height:155px;border-radius:12px;background:#eeeaf7;display:flex;align-items:center;justify-content:center;font-size:65px}
-.card h3{font-size:17px}
-.card p{color:#666;font-size:14px;line-height:1.5}
-.tag{font-size:11px;color:#7552a3;font-weight:bold}
-.buy{display:block;background:#7250a5;color:white;text-decoration:none;text-align:center;padding:13px;border-radius:10px;font-weight:bold;margin-top:15px}
-.buy:hover{background:#51377c}
-.notice{font-size:12px;color:#777;line-height:1.5;margin-top:25px}
-footer{text-align:center;background:#17152b;color:#ddd;padding:25px;margin-top:35px;font-size:13px}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #111111;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #080808;
+  color: white;
+  padding: 25px 18px;
+  text-align: center;
+  border-bottom: 2px solid #FFB347;
+}
+
+.logo {
+  font-size: 29px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+header p {
+  color: #FFB347;
+  margin-bottom: 0;
+}
+
+main {
+  max-width: 1050px;
+  margin: auto;
+  padding: 22px 16px;
+}
+
+.hero {
+  background: linear-gradient(120deg, #242424, #3A2A18);
+  color: white;
+  padding: 35px 22px;
+  border-radius: 18px;
+  margin-bottom: 25px;
+  border: 1px solid #FFB347;
+}
+
+.hero h1 {
+  font-size: 27px;
+  margin: 0 0 10px;
+}
+
+.hero p {
+  line-height: 1.5;
+  color: #eeeeee;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  background: #242424;
+  color: white;
+  border: 1px solid #FFB347;
+  border-radius: 12px;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+input::placeholder {
+  color: #bbbbbb;
+}
+
+h2 {
+  font-size: 21px;
+  color: #FFB347;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 17px;
+}
+
+.card {
+  background: #242424;
+  border: 1px solid #383838;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 3px 15px #00000055;
+}
+
+.photo {
+  height: 155px;
+  border-radius: 12px;
+  background: #333333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 65px;
+}
+
+.card h3 {
+  font-size: 17px;
+  color: white;
+}
+
+.card p {
+  color: #cccccc;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.tag {
+  font-size: 11px;
+  color: #FFB347;
+  font-weight: bold;
+}
+
+.buy {
+  display: block;
+  background: #FFB347;
+  color: #171717;
+  text-decoration: none;
+  text-align: center;
+  padding: 13px;
+  border-radius: 10px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.buy:hover {
+  background: #ffc875;
+}
+
+.notice {
+  font-size: 12px;
+  color: #aaaaaa;
+  line-height: 1.5;
+  margin-top: 25px;
+}
+
+footer {
+  text-align: center;
+  background: #080808;
+  color: #cccccc;
+  padding: 25px;
+  margin-top: 35px;
+  font-size: 13px;
+  border-top: 2px solid #FFB347;
+}
 </style>
 </head>
+
 <body>
+
 <header>
   <div class="logo">VELLORA OFERTAS</div>
   <p>Achadinhos, novidades e ofertas especiais.</p>
 </header>
 
 <main>
+
   <section class="hero">
     <h1>Encontre sua próxima oferta!</h1>
     <p>Produtos selecionados para facilitar suas compras e ajudar você a economizar.</p>
@@ -46,6 +176,7 @@ footer{text-align:center;background:#17152b;color:#ddd;padding:25px;margin-top:3
   <h2>🔥 Ofertas em destaque</h2>
 
   <section class="products" id="products">
+
     <article class="card">
       <div class="photo">🎧</div>
       <span class="tag">EXEMPLO DE PRODUTO</span>
@@ -69,6 +200,7 @@ footer{text-align:center;background:#17152b;color:#ddd;padding:25px;margin-top:3
       <p>Adicione aqui a descrição e o preço do produto.</p>
       <a class="buy" href="#" target="_blank" rel="noopener">COMPRAR AGORA</a>
     </article>
+
   </section>
 
   <p class="notice">
@@ -77,6 +209,7 @@ footer{text-align:center;background:#17152b;color:#ddd;padding:25px;margin-top:3
     sem custo adicional para o comprador. Preços e disponibilidade
     devem ser confirmados no site do vendedor.
   </p>
+
 </main>
 
 <footer>
@@ -86,10 +219,12 @@ footer{text-align:center;background:#17152b;color:#ddd;padding:25px;margin-top:3
 <script>
 document.getElementById("search").addEventListener("input", function(){
   const term = this.value.toLowerCase();
+
   document.querySelectorAll(".card").forEach(card => {
     card.style.display = card.innerText.toLowerCase().includes(term) ? "" : "none";
   });
 });
 </script>
+
 </body>
 </html>
