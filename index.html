@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vellora Ofertas | As melhores ofertas</title>
+<title>Vellora Ofertas</title>
 
 <style>
 * {
@@ -19,21 +19,18 @@ body {
 
 header {
   background: #080808;
-  color: white;
-  padding: 25px 18px;
   text-align: center;
+  padding: 25px 15px;
   border-bottom: 2px solid #FFB347;
 }
 
 .logo {
   font-size: 29px;
   font-weight: bold;
-  letter-spacing: 1px;
 }
 
 header p {
   color: #FFB347;
-  margin-bottom: 0;
 }
 
 main {
@@ -44,21 +41,19 @@ main {
 
 .hero {
   background: linear-gradient(120deg, #242424, #3A2A18);
-  color: white;
   padding: 35px 22px;
   border-radius: 18px;
-  margin-bottom: 25px;
   border: 1px solid #FFB347;
+  margin-bottom: 25px;
 }
 
 .hero h1 {
   font-size: 27px;
-  margin: 0 0 10px;
 }
 
 .hero p {
-  line-height: 1.5;
   color: #eeeeee;
+  line-height: 1.5;
 }
 
 input {
@@ -77,7 +72,6 @@ input::placeholder {
 }
 
 h2 {
-  font-size: 21px;
   color: #FFB347;
 }
 
@@ -92,7 +86,6 @@ h2 {
   border: 1px solid #383838;
   border-radius: 15px;
   padding: 15px;
-  box-shadow: 0 3px 15px #00000055;
 }
 
 .photo {
@@ -107,7 +100,6 @@ h2 {
 
 .card h3 {
   font-size: 17px;
-  color: white;
 }
 
 .card p {
@@ -117,8 +109,16 @@ h2 {
 }
 
 .tag {
+  display: inline-block;
+  margin-top: 12px;
   font-size: 11px;
   color: #FFB347;
+  font-weight: bold;
+}
+
+.price {
+  color: #FFB347;
+  font-size: 21px;
   font-weight: bold;
 }
 
@@ -171,34 +171,62 @@ footer {
     <p>Produtos selecionados para facilitar suas compras e ajudar você a economizar.</p>
   </section>
 
-  <input id="search" type="search" placeholder="Pesquisar produtos...">
+  <input
+    id="search"
+    type="search"
+    placeholder="Pesquisar produtos..."
+  >
 
   <h2>🔥 Ofertas em destaque</h2>
 
-  <section class="products" id="products">
+  <section class="products">
+
+    <!-- PRODUTO 1: CÂMERA -->
+
+    <article class="card">
+      <div class="photo">📷</div>
+      <span class="tag">OFERTA EM DESTAQUE</span>
+
+      <h3>Câmera Digital 4K 48MP</h3>
+
+      <p>
+        Câmera compacta com zoom 8x,
+        tela flip de 180° para selfies
+        e design portátil.
+      </p>
+
+      <div class="price">R$ 91,42</div>
+
+      <a
+        class="buy"
+        href="https://s.shopee.com.br/2Vu2c66yQ9?share_channel_code=1"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        COMPRAR AGORA
+      </a>
+    </article>
+
+    <!-- PRODUTO 2 -->
 
     <article class="card">
       <div class="photo">🎧</div>
-      <span class="tag">EXEMPLO DE PRODUTO</span>
+      <span class="tag">EM BREVE</span>
+
       <h3>Fone Bluetooth</h3>
-      <p>Adicione aqui a descrição e o preço do produto.</p>
-      <a class="buy" href="#" target="_blank" rel="noopener">COMPRAR AGORA</a>
+
+      <p>Em breve teremos mais informações e ofertas deste produto.</p>
     </article>
+
+    <!-- PRODUTO 3 -->
 
     <article class="card">
       <div class="photo">⌚</div>
-      <span class="tag">EXEMPLO DE PRODUTO</span>
-      <h3>Relógio inteligente</h3>
-      <p>Adicione aqui a descrição e o preço do produto.</p>
-      <a class="buy" href="#" target="_blank" rel="noopener">COMPRAR AGORA</a>
-    </article>
+      <span class="tag">EM BREVE</span>
 
-    <article class="card">
-      <div class="photo">🎒</div>
-      <span class="tag">EXEMPLO DE PRODUTO</span>
-      <h3>Mochila moderna</h3>
-      <p>Adicione aqui a descrição e o preço do produto.</p>
-      <a class="buy" href="#" target="_blank" rel="noopener">COMPRAR AGORA</a>
+      <h3>Relógio inteligente</h3>
+
+      <p>Em breve teremos mais informações e ofertas deste produto.</p>
     </article>
 
   </section>
@@ -206,8 +234,8 @@ footer {
   <p class="notice">
     A Vellora Ofertas é uma vitrine de divulgação de produtos.
     Alguns links podem ser de afiliados, gerando comissão
-    sem custo adicional para o comprador. Preços e disponibilidade
-    devem ser confirmados no site do vendedor.
+    sem custo adicional para o comprador.
+    Preços e disponibilidade devem ser confirmados na Shopee.
   </p>
 
 </main>
@@ -217,11 +245,12 @@ footer {
 </footer>
 
 <script>
-document.getElementById("search").addEventListener("input", function(){
+document.getElementById("search").addEventListener("input", function() {
   const term = this.value.toLowerCase();
 
   document.querySelectorAll(".card").forEach(card => {
-    card.style.display = card.innerText.toLowerCase().includes(term) ? "" : "none";
+    card.style.display =
+      card.innerText.toLowerCase().includes(term) ? "" : "none";
   });
 });
 </script>
