@@ -4,210 +4,92 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Vellora Ofertas - Encontre achadinhos, ofertas e produtos selecionados.">
-<title>Vellora Ofertas</title>
-
+<title>Vellora Ofertas | As melhores ofertas</title>
 <style>
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background: #f7f6fa;
-  color: #252333;
-}
-
-header {
-  background: #211638;
-  color: white;
-  padding: 24px 18px;
-  text-align: center;
-}
-
-.logo {
-  font-size: 29px;
-  font-weight: bold;
-  letter-spacing: 1px;
-}
-
-header p {
-  margin-top: 8px;
-  color: #d8cbed;
-  font-size: 14px;
-}
-
-nav {
-  background: white;
-  padding: 15px;
-  text-align: center;
-  border-bottom: 1px solid #eee;
-}
-
-nav a {
-  color: #49346b;
-  text-decoration: none;
-  margin: 0 9px;
-  font-size: 14px;
-  font-weight: bold;
-}
-
-.banner {
-  margin: 22px 16px;
-  padding: 35px 22px;
-  border-radius: 18px;
-  background: linear-gradient(135deg, #49316c, #9164b8);
-  color: white;
-}
-
-.banner h1 {
-  font-size: 27px;
-  margin-bottom: 12px;
-}
-
-.banner p {
-  line-height: 1.5;
-  color: #f0e8fa;
-}
-
-.container {
-  padding: 12px 16px 35px;
-}
-
-.section-title {
-  font-size: 22px;
-  margin: 15px 0 20px;
-}
-
-.products {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 14px;
-}
-
-.product {
-  background: white;
-  border-radius: 14px;
-  overflow: hidden;
-  box-shadow: 0 3px 12px #0000000b;
-  padding-bottom: 14px;
-}
-
-.product img {
-  width: 100%;
-  height: 145px;
-  object-fit: contain;
-  background: #f0eef3;
-  padding: 10px;
-}
-
-.product h3 {
-  font-size: 15px;
-  padding: 12px 10px 7px;
-}
-
-.product p {
-  font-size: 12px;
-  color: #777;
-  padding: 0 10px;
-  line-height: 1.4;
-}
-
-.price {
-  color: #49316c;
-  font-size: 18px;
-  font-weight: bold;
-  padding: 12px 10px;
-}
-
-.buy {
-  display: block;
-  background: #49316c;
-  color: white;
-  text-decoration: none;
-  text-align: center;
-  padding: 12px 5px;
-  margin: 0 10px;
-  border-radius: 8px;
-  font-size: 13px;
-  font-weight: bold;
-}
-
-.buy:hover {
-  background: #694a94;
-}
-
-footer {
-  background: #211638;
-  color: #ddd;
-  text-align: center;
-  padding: 25px 15px;
-  font-size: 13px;
-  line-height: 1.8;
-}
-
-@media (min-width: 700px) {
-  .products {
-    grid-template-columns: repeat(4, 1fr);
-  }
-  .container {
-    max-width: 1100px;
-    margin: auto;
-  }
-}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f7fa;color:#202033;font-family:Arial,sans-serif}
+header{background:#17152b;color:white;padding:25px 18px;text-align:center}
+.logo{font-size:29px;font-weight:bold;letter-spacing:1px}
+header p{color:#d2cdea;margin-bottom:0}
+main{max-width:1050px;margin:auto;padding:22px 16px}
+.hero{background:linear-gradient(120deg,#29234c,#7654a5);color:white;padding:35px 22px;border-radius:18px;margin-bottom:25px}
+.hero h1{font-size:27px;margin:0 0 10px}
+.hero p{line-height:1.5}
+input{width:100%;padding:15px;border:1px solid #ddd;border-radius:12px;font-size:16px;margin-bottom:25px}
+h2{font-size:21px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
+.card{background:white;border-radius:15px;padding:15px;box-shadow:0 3px 15px #0000000c}
+.photo{height:155px;border-radius:12px;background:#eeeaf7;display:flex;align-items:center;justify-content:center;font-size:65px}
+.card h3{font-size:17px}
+.card p{color:#666;font-size:14px;line-height:1.5}
+.tag{font-size:11px;color:#7552a3;font-weight:bold}
+.buy{display:block;background:#7250a5;color:white;text-decoration:none;text-align:center;padding:13px;border-radius:10px;font-weight:bold;margin-top:15px}
+.buy:hover{background:#51377c}
+.notice{font-size:12px;color:#777;line-height:1.5;margin-top:25px}
+footer{text-align:center;background:#17152b;color:#ddd;padding:25px;margin-top:35px;font-size:13px}
 </style>
 </head>
-
 <body>
-
 <header>
   <div class="logo">VELLORA OFERTAS</div>
-  <p>Seu próximo achadinho está aqui.</p>
+  <p>Achadinhos, novidades e ofertas especiais.</p>
 </header>
 
-<nav>
-  <a href="#">Início</a>
-  <a href="#produtos">Ofertas</a>
-  <a href="#sobre">Sobre nós</a>
-</nav>
+<main>
+  <section class="hero">
+    <h1>Encontre sua próxima oferta!</h1>
+    <p>Produtos selecionados para facilitar suas compras e ajudar você a economizar.</p>
+  </section>
 
-<section class="banner">
-  <h1>Ofertas que valem a pena!</h1>
-  <p>Descubra produtos selecionados, achadinhos e oportunidades para comprar melhor.</p>
-</section>
+  <input id="search" type="search" placeholder="Pesquisar produtos...">
 
-<main class="container" id="produtos">
-  <h2 class="section-title">Nossos destaques</h2>
+  <h2>🔥 Ofertas em destaque</h2>
 
-  <div class="products">
-
-    <article class="product">
-      <img src="https://placehold.co/400x300/f0eef3/49316c?text=Produto+1" alt="Foto do produto 1">
-      <h3>Seu primeiro produto</h3>
-      <p>Adicione aqui a descrição do produto.</p>
-      <div class="price">Consulte o preço</div>
-      <a class="buy" href="#" target="_blank" rel="noopener noreferrer">COMPRAR AGORA</a>
+  <section class="products" id="products">
+    <article class="card">
+      <div class="photo">🎧</div>
+      <span class="tag">EXEMPLO DE PRODUTO</span>
+      <h3>Fone Bluetooth</h3>
+      <p>Adicione aqui a descrição e o preço do produto.</p>
+      <a class="buy" href="#" target="_blank" rel="noopener">COMPRAR AGORA</a>
     </article>
 
-    <article class="product">
-      <img src="https://placehold.co/400x300/f0eef3/49316c?text=Produto+2" alt="Foto do produto 2">
-      <h3>Seu segundo produto</h3>
-      <p>Adicione aqui a descrição do produto.</p>
-      <div class="price">Consulte o preço</div>
-      <a class="buy" href="#" target="_blank" rel="noopener noreferrer">COMPRAR AGORA</a>
+    <article class="card">
+      <div class="photo">⌚</div>
+      <span class="tag">EXEMPLO DE PRODUTO</span>
+      <h3>Relógio inteligente</h3>
+      <p>Adicione aqui a descrição e o preço do produto.</p>
+      <a class="buy" href="#" target="_blank" rel="noopener">COMPRAR AGORA</a>
     </article>
 
-  </div>
+    <article class="card">
+      <div class="photo">🎒</div>
+      <span class="tag">EXEMPLO DE PRODUTO</span>
+      <h3>Mochila moderna</h3>
+      <p>Adicione aqui a descrição e o preço do produto.</p>
+      <a class="buy" href="#" target="_blank" rel="noopener">COMPRAR AGORA</a>
+    </article>
+  </section>
+
+  <p class="notice">
+    A Vellora Ofertas é uma vitrine de divulgação de produtos.
+    Alguns links podem ser de afiliados, gerando comissão
+    sem custo adicional para o comprador. Preços e disponibilidade
+    devem ser confirmados no site do vendedor.
+  </p>
 </main>
 
-<footer id="sobre">
-  <strong>VELLORA OFERTAS</strong>
-  <p>Achadinhos e ofertas em um só lugar.</p>
-  <p>Alguns links podem gerar comissão para nossa loja, sem custo adicional para você.</p>
-  <p>© 2026 Vellora Ofertas</p>
+<footer>
+  © 2026 Vellora Ofertas — Todos os direitos reservados.
 </footer>
 
+<script>
+document.getElementById("search").addEventListener("input", function(){
+  const term = this.value.toLowerCase();
+  document.querySelectorAll(".card").forEach(card => {
+    card.style.display = card.innerText.toLowerCase().includes(term) ? "" : "none";
+  });
+});
+</script>
 </body>
 </html>
